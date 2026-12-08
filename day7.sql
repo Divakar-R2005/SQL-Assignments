@@ -1,3 +1,4 @@
+
 CREATE DATABASE LogisticsShipmentAnalysis
 
 USE LogisticsShipmentAnalysis

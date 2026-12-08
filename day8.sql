@@ -1,6 +1,5 @@
 CREATE DATABASE BankFundsTransfer;
 
-
 USE BankFundsTransfer;
 
 -- =============================================

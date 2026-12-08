@@ -1,4 +1,3 @@
-
 -- Create Database
 CREATE DATABASE RetailSalesDB
 

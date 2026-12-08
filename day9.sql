@@ -1,3 +1,4 @@
+
 USE RetailSalesDB;
 
 INSERT INTO Suppliers (SupplierName)
